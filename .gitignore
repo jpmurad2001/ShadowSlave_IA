@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.log
+pipeline.log
+
+# Pastas de dados pesados (opcionalmente incluídas pelo usuário, mas sugerido ignorar)
+Volumes/
+Imagens_Finais/
+referencias_visuais/
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db

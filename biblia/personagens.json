@@ -1,0 +1,48 @@
+{
+  "Sunless": {
+    "atributos_base": "skin: pale, hair: unkempt, eye color: brown, body type: slender, height: average, race/species: human",
+    "equipamento_atual": "restraints, worn clothing"
+  },
+  "O cara astuto": {
+    "atributos_base": "adulto, olhos rápidos e desesperados, pele não descrita",
+    "equipamento_atual": "nenhum"
+  },
+  "A voz suave": {
+    "atributos_base": "suave e inteligente, voz não descrita",
+    "equipamento_atual": "nenhum"
+  },
+  "O escravo astuto": {
+    "atributos_base": {
+      "skin": "pálido",
+      "hair": "escuro",
+      "eye color": "castanho",
+      "body type": "magro",
+      "height": "1.75m",
+      "race/species": "humano"
+    },
+    "equipamento_atual": "corrente"
+  },
+  "O estudioso": {
+    "atributos_base": {
+      "skin": "claro",
+      "hair": "loiro",
+      "eye color": "azul",
+      "body type": "magro",
+      "height": "1.85m",
+      "race/species": "humano"
+    },
+    "equipamento_atual": "corrente"
+  },
+  "Larva do Rei da Montanha": {
+    "atributos_base": "duas pernas atarracadas, um torso esquelético e arqueado e mãos desproporcionalmente longas e multijuntas – duas delas, cada uma terminando com um conjunto de garras ósseas horripilantes, e outras duas, estas mais curtas, terminando com dedos quase humanos. A pelagem era amarelada e desgrenhada, grossa o suficiente para parar flechas e espadas.",
+    "equipamento_atual": ""
+  },
+  "O jovem soldado": {
+    "atributos_base": "jovem, bonito, armadura de couro sem sujeira ou sangue",
+    "equipamento_atual": "espada afiada"
+  },
+  "Hero": {
+    "atributos_base": "young soldier, tall, muscular build, short brown hair, blue eyes",
+    "equipamento_atual": "long sword"
+  }
+}

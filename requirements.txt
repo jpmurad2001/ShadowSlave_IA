@@ -1,0 +1,4 @@
+# Shadow Slave — Pipeline de Direção de Arte
+# Instale com: pip install -r requirements.txt
+
+pdfplumber>=0.10.0

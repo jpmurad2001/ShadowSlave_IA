@@ -1,0 +1,107 @@
+{
+  "3": {
+    "inputs": {
+      "seed": 259848309601017,
+      "steps": 60,
+      "cfg": 7,
+      "sampler_name": "dpmpp_2m",
+      "scheduler": "karras",
+      "denoise": 1,
+      "model": [
+        "4",
+        0
+      ],
+      "positive": [
+        "6",
+        0
+      ],
+      "negative": [
+        "7",
+        0
+      ],
+      "latent_image": [
+        "5",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "4": {
+    "inputs": {
+      "ckpt_name": "ghostmix_v20Bakedvae.safetensors"
+    },
+    "class_type": "CheckpointLoaderSimple",
+    "_meta": {
+      "title": "Load Checkpoint"
+    }
+  },
+  "5": {
+    "inputs": {
+      "width": 512,
+      "height": 768,
+      "batch_size": 1
+    },
+    "class_type": "EmptyLatentImage",
+    "_meta": {
+      "title": "Empty Latent Image"
+    }
+  },
+  "6": {
+    "inputs": {
+      "text": "Sunny is standing on a dark, ash-covered cliff in the Forgotten Shore, looking at a massive ruined city in the distance under a gloomy sky. extremely pale porcelain skin, messy black hair, intense dark eyes, thin wiry build. wearing sleek black silk armor, holding a dark long sword. shifting amorphous shadows around his feet. (masterpiece, best quality:1.2), watercolor painting style, dark fantasy illustration, ink wash, gritty texture, heavy shadows, somber atmosphere, muted colors, loose brushstrokes, grimdark aesthetic, subtle retro game art influence, dithering texture:0.6",
+      "clip": [
+        "4",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "7": {
+    "inputs": {
+      "text": "3d render, realistic, bright colors, cheerful, clean lines, smooth, shiny skin, muscular bulky build, smiling, modern clothes, bright lighting, anime screenshot, cartoon, photograph",
+      "clip": [
+        "4",
+        1
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Prompt)"
+    }
+  },
+  "8": {
+    "inputs": {
+      "samples": [
+        "3",
+        0
+      ],
+      "vae": [
+        "4",
+        2
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode"
+    }
+  },
+  "9": {
+    "inputs": {
+      "filename_prefix": "ComfyUI",
+      "images": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image"
+    }
+  }
+}
